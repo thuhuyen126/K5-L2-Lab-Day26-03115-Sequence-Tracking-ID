@@ -2,8 +2,8 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm:
-- Lớp / Level:
+- Tên nhóm:03115
+- Lớp / Level: L@
 - Repo nhóm: `K5-<Level>-DAY26-<TenNhom>-SequenceTrackingID`
 
 ## Thành viên
