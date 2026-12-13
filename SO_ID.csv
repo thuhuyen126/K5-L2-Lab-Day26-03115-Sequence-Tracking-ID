@@ -1,1 +1,18 @@
 gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+1,Car,Ô tô tại frame 0 (x=15.64 m; y=6.18 m),0,12,Huyen
+2,Car,Ô tô tại frame 0 (x=23.91 m; y=6.11 m),0,19,Huyen
+3,Van,Xe van tại frame 0 (x=41.17 m; y=3.22 m),0,22,Huyen
+4,Pedestrian,Người đi bộ tại frame 0 (x=19.46 m; y=-9.19 m),0,15,Huyen
+5,Pedestrian,Người đi bộ tại frame 0 (x=36.01 m; y=-5.34 m),0,24,Huyen
+6,Pedestrian,Người đi bộ tại frame 0 (x=35.98 m; y=-4.61 m),0,24,Huyen
+7,Pedestrian,Người đi bộ tại frame 0 (x=35.86 m; y=-3.81 m),0,24,Huyen
+8,Cyclist,Người đi xe đạp tại frame 0 (x=29.66 m; y=4.19 m),0,13,Huyen
+9,Pedestrian,Người đi bộ tại frame 0 (x=11.41 m; y=-8.24 m),0,3,Huyen
+10,Pedestrian,Người đi bộ tại frame 0 (x=11.83 m; y=-7.42 m),0,6,Huyen
+11,Pedestrian,Người đi bộ tại frame 0 (x=11.81 m; y=-6.87 m),0,8,Huyen
+12,Pedestrian,Người đi bộ tại frame 0 (x=11.82 m; y=-5.98 m),0,9,Huyen
+13,Pedestrian,Người đi bộ tại frame 0 (x=11.86 m; y=-5.04 m),0,11,Huyen
+14,Car,Ô tô tại frame 0 (x=31.80 m; y=6.37 m),0,24,Huyen
+15,Pedestrian,Người đi bộ tại frame 15 (x=50.27 m; y=-6.85 m),15,24,Hoa
+16,Pedestrian,Người đi bộ tại frame 15 (x=50.17 m; y=-5.95 m),15,24,Hoa
+17,Car,Ô tô tại frame 18 (x=39.18 m; y=6.38 m),18,24,Hoa
